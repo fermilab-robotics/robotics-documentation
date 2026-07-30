@@ -20,4 +20,4 @@ icon: lucide/rocket
 
 
 ### Robot
-1. [Setup the robot](../robot/index.md)
+1. [Setup the robot](../hardware/robot/index.md)

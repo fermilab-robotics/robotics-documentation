@@ -11,3 +11,9 @@ This system provides a modular Docker deployment system for Fermilab's custom ro
 - [Installation](installation/index.md)
 - [Troubleshooting](troubleshooting/index.md)
 
+
+
+# Excellent External Sources
+- Articulated Robotics
+    - Blog: https://articulatedrobotics.xyz/
+    - Channel: https://www.youtube.com/@ArticulatedRobotics
