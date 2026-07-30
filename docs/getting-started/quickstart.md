@@ -1,1 +1,3 @@
 # Quickstart
+
+To quickly startup the framework and drive the robot, start by...

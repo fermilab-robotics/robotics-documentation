@@ -23,12 +23,42 @@ nav = [
     "getting-started/quickstart.md",
     "getting-started/installation.md"
   ]},
-  {"Robot" = [
-    "robot/index.md"
+  {"Installation" = [
+    "installation/index.md",
+    "installation/raspberry_pi_os.md",
+    "installation/docker.md",
+    "installation/github.md",
   ]},
-  {"Meta" = [
-    "meta/examples.md",
-    "meta/markdown.md"
+  {"Laptop" = [
+    "laptop/index.md"
+  ]},
+  {"Robot" = [
+    "robot/index.md",
+    "robot/startup.md",
+  ]},
+  {"Controller" = [
+    "controller/index.md"
+  ]},
+  {"Docker" = [
+    "docker/index.md",
+    "docker/stages.md"
+  ]},
+  {"Robot Operating System" = [
+    "ros/index.md",
+    "ros/launch_files.md"
+  ]},
+  {"Networking" = [
+    "networking/index.md",
+    "networking/ssh.md",
+  ]},
+  {"Troubleshooting" = [
+    "troubleshooting/index.md"
+  ]},
+  {"Documentation" = [
+    "documentation/index.md",
+    "documentation/examples.md",
+    "documentation/markdown.md",
+    "documentation/add_new_page.md"
   ]}
   
 ]
@@ -130,6 +160,7 @@ language = "en"
 
 # Zensical provides a number of feature toggles that change the behavior
 # of the documentation site.
+
 features = [
     # Zensical includes an announcement bar. This feature allows users to
     # dismiss it when they have read the announcement.
@@ -228,7 +259,7 @@ features = [
     # When sections are enabled, top-level sections are rendered as groups in
     # the sidebar for viewports above 1220px, but remain as-is on mobile.
     # https://zensical.org/docs/setup/navigation/#navigation-sections
-    "navigation.sections",
+    # "navigation.sections",
 
     # When tabs are enabled, top-level sections are rendered in a menu layer
     # below the header for viewports above 1220px, but remain as-is on mobile.

@@ -6,16 +6,10 @@ icon: lucide/rocket
 
 - [Prerequisites](./prerequisites.md) 
 - [Quickstart](./quickstart.md) 
+- [Installation](./installation.md) - Setup the framework on blank single-board computers
 
 
-## Detailed Instructions to get up and running:
-
-Prerequisites for the framework are:
-
-- A laptop running Linux Ubuntu
-- Docker (for building environment)
-- Docker compose (for docker workflow)
-
+## Installation Instructions
 
 ### Laptop:
 1. [Setup the development laptop]()

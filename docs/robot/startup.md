@@ -1,11 +1,10 @@
 
-# QUICKSTART
+# Startup
 
-Ensure the Pi is connected to the internet.
+Ensure the Pi is connected to the internet (either by temporarily connecting to through mobile USB tethering, mobile access point, )
 Run:
 `docker compose build robot`
 `docker compose up robot -d`
-
 
 To check failure logs:
 docker compose logs robot

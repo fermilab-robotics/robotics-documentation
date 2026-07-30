@@ -72,4 +72,4 @@ newgrp docker
 
 
 
-Success! Now go to [build_robot](./build_robot.md) to build the project!
+Success! Now go to [build_robot]() to build the project!
