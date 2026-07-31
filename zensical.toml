@@ -16,13 +16,13 @@
 # Read more: https://zensical.org/docs/setup/navigation/
 
 nav = [
-  {"Home" = "index.md"},
-  {"Getting Started" = "getting-started"},
-  {"Installation" = "installation"},
-  {"Hardware" = "hardware"},
-  {"Software" = "software"},
-  {"Troubleshooting" = "troubleshooting"},
-  {"Dev & Docs" = "documentation"}
+  "index.md",
+  "getting-started",
+  "installation",
+  "hardware",
+  "software",
+  "troubleshooting",
+  "documentation"
 ]
 #  nav = [
 #   {"Home" = "index.md"},
@@ -92,7 +92,7 @@ nav = [
 # The site_name is shown in the page header and the browser window title
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_name
-site_name = "AD Robotics"
+site_name = "Modular Robotics Framework Documentation"
 
 # Offline vs. ONline usage:
 [project.plugins.offline]
@@ -107,12 +107,12 @@ site_description = "Technical Documentation and Wiki for AD Robotics"
 # The site_author attribute. This is used in the HTML head element.
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_author
-site_author = "<your name here>"
+site_author = "Rayyan Khan"
 
 # The site_url is the canonical URL for your site. When building online
 # documentation you should set this.
 # Read more: https://zensical.org/docs/setup/basics/#site_url
-#site_url = "https://www.example.com/"
+site_url = "https://fermilab-robotics.github.io/robotics-documentation"
 
 # The copyright notice appears in the page footer and can contain an HTML
 # fragment.
@@ -291,7 +291,7 @@ features = [
     # When tabs are enabled, top-level sections are rendered in a menu layer
     # below the header for viewports above 1220px, but remain as-is on mobile.
     # https://zensical.org/docs/setup/navigation/#navigation-tabs
-    "navigation.tabs",
+    # "navigation.tabs",
 
     # When sticky tabs are enabled, navigation tabs will lock below the header
     # and always remain visible when scrolling down.
