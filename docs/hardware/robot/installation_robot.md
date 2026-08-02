@@ -72,4 +72,4 @@ newgrp docker
 
 
 
-Success! Now go to [build_robot]() to build the project!
+Success! Now go to [bau]() to build the project!

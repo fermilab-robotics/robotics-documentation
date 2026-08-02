@@ -1,3 +1,7 @@
+---
+icon: lucide/square-terminal
+---
+
 # SSH guide
 
 

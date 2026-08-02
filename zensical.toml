@@ -15,80 +15,81 @@
 #
 # Read more: https://zensical.org/docs/setup/navigation/
 
-nav = [
-  "index.md",
-  "getting-started",
-  "installation",
-  "hardware",
-  "software",
-  "troubleshooting",
-  "documentation"
-]
-#  nav = [
+# nav = [
 #   {"Home" = "index.md"},
-#   {"Getting Started" = [
-#     "getting-started/index.md",
-#     "getting-started/prerequisites.md",
-#     "getting-started/quickstart.md",
-#     "getting-started/installation.md"
-#   ]},
-#   {"Installation" = [
-#     "installation/index.md",
-#     "installation/raspberry_pi_os.md",
-#     "installation/docker.md",
-#     "installation/github.md",
-#   ]},
-#   {"Laptop" = [
-#     "laptop/index.md"
-#   ]},
-#   {"Robot" = [
-#     "robot/index.md",
-#     "robot/startup.md",
-#     "robot/power.md",
-#     "robot/rtc_clock.md"
-#   ]},
-#   {"Controller" = [
-#     "controller/index.md",
-#     "controller/fix_orientation.md"
-#   ]},
-#   {"Docker" = [
-#     "docker/index.md",
-#     "docker/stages.md",
-#     "docker/docker-compose.md"
-#   ]},
-#   {"Robot Operating System" = [
-#     "ros/index.md",
-#     "ros/launch_files.md",
-#     "ros/urdf.md",
-#     "ros/gazebo.md"
-#   ]},
-#   {"Networking" = [
-#     "networking/index.md",
-#     "networking/ssh.md",
-#     "networking/dds_config.md",
-#     "networking/wifi.md"
-#   ]},
-#   {"Troubleshooting" = [
-#     "troubleshooting/index.md",
-#     "troubleshooting/time_issues.md",
-#     "troubleshooting/gui_issues.md",
-#     "troubleshooting/hardware_access_issues.md",
-#     "troubleshooting/power_issues.md"
-#   ]},
-#   {
-#     "Development" = [
-#       "development/index.md",
-#       "development/github-actions.md"
-#     ]
-#   },
-#   {"Documentation" = [
-#     "documentation/index.md",
-#     "documentation/examples.md",
-#     "documentation/markdown.md",
-#     "documentation/add_new_page.md"
-#   ]}
-  
+#   {"Getting Started" = "getting-started"},
+#   {"Installation" = "installation"},
+#   {"Hardware" = "hardware"},
+#   {"Software" = "software"},
+#   {"Troubleshooting" = "troubleshooting"},
+#   {"Documentation" = "documentation"}
 # ]
+ nav = [
+  {"Home" = "index.md"},
+  {"Getting Started" = [
+    "getting-started/index.md",
+    "getting-started/prerequisites.md",
+    "getting-started/quickstart.md",
+    "getting-started/installation.md"
+  ]},
+  {"Installation" = [
+    "installation/index.md",
+    "installation/raspberry_pi_os.md",
+    "installation/docker.md",
+    "installation/github.md",
+  ]},
+  {"Hardware" = [
+    "hardware/index.md",
+    {"Robot" = [
+      "hardware/robot/index.md",
+      "hardware/robot/startup.md",
+      "hardware/robot/rtc_clock.md"
+      ]},
+    {"Controller" = [
+    "controller/index.md",
+    "controller/fix_orientation.md"
+    ]},
+  ]},
+  {"Software" = [
+  
+    {"Docker" = [
+      "docker/index.md",
+      "docker/stages.md",
+      "docker/docker-compose.md"
+    ]},
+    {"Robot Operating System" = [
+      "ros/index.md",
+      "ros/launch_files.md",
+      "ros/urdf.md",
+      "ros/gazebo.md"
+    ]},
+  ]},
+  {"Networking" = [
+    "networking/index.md",
+    "networking/access_point.md",
+    "networking/static_ip.md",
+    "networking/ssh.md",
+    "networking/dds_config.md",
+  ]},
+  {"Troubleshooting" = [
+    "troubleshooting/index.md",
+    "troubleshooting/time_issues.md",
+    "troubleshooting/gui_issues.md",
+    "troubleshooting/hardware_access_issues.md",
+    "troubleshooting/power_issues.md",
+  ]},
+  {"Development" = [
+      "development/index.md",
+      "development/github-actions.md"
+  ]},
+  {"Documentation" = [
+    "documentation/index.md",
+    "documentation/examples.md",
+    "documentation/markdown.md",
+    "documentation/add_new_page.md"
+  ]}
+  
+]
 # The site_name is shown in the page header and the browser window title
 #
 # Read more: https://zensical.org/docs/setup/basics/#site_name
@@ -291,7 +292,7 @@ features = [
     # When tabs are enabled, top-level sections are rendered in a menu layer
     # below the header for viewports above 1220px, but remain as-is on mobile.
     # https://zensical.org/docs/setup/navigation/#navigation-tabs
-    # "navigation.tabs",
+    "navigation.tabs",
 
     # When sticky tabs are enabled, navigation tabs will lock below the header
     # and always remain visible when scrolling down.

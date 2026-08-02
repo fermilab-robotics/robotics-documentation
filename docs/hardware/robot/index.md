@@ -20,3 +20,4 @@ A laptop with the following programs installed:
 
 1. [Install Raspberry Pi OS on the robot](../../installation/raspberry_pi_os.md)
 2. [Clone the Github repository onto the robot](../../installation/github.md)
+3. [Install Docker onto the robot](../../)
