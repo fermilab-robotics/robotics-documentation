@@ -3174,6 +3174,9 @@ flowchart TD
     ros_comm --&gt;|No| comms_issue[Go to Network Issues]
     ros_comm --&gt;|Yes| ros_launch[Are ROS2 launch files launching?]
 
+    ros_launch --&gt; |Yes| time_issue{Are the ROS nodes rejecting due to time difference?}
+    ros_launch --&gt; |No| check_ros_syntax{Check the error}
+
     pi_net --&gt;|Yes| pi_time[Is Pi Time correct?]
     pi_net --&gt;|No| connect_pi[Connect to internet and retry]</code></pre>
 <h2 id="software-issues">Software Issues<a class="headerlink" href="#software-issues" title="Permanent link">&para;</a></h2>

@@ -2990,17 +2990,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#prerequisites" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        Prerequisites
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#setup-steps" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -3129,27 +3118,13 @@
 
 <h1 id="robot-setup">Robot Setup<a class="headerlink" href="#robot-setup" title="Permanent link">&para;</a></h1>
 <p>This guide covers setting up the robot's software.</p>
-<h3 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h3>
-<p>A laptop with the following programs installed:</p>
-<ul>
-<li><a href="https://www.raspberrypi.com/software/">Raspberry Pi Imager</a></li>
-<li>Single-board computer: A Raspberry Pi with at least 4GB of RAM (e.g. Pi 4 or Pi 5)</li>
-<li>MicroSD card (or NVMe drive) with at least 32GB</li>
-<li><a href="https://code.visualstudio.com/">VSCode</a></li>
-</ul>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>In principle, an Nvidia Jetson Nano/Orin could run the robotic framework if the appropriate Docker stage was <a href="./software/docker/stages#adding-a-new-docker-stage">created</a>; however this has not been tested.</p>
-</div>
 <h2 id="setup-steps">Setup Steps<a class="headerlink" href="#setup-steps" title="Permanent link">&para;</a></h2>
 <ol>
 <li><a href="../raspberry_pi/raspberry_pi_os.html">Install Raspberry Pi OS on the robot</a></li>
 <li><a href="../../getting-started/cloning_the_repo.html">Clone the Github repository onto the robot</a></li>
 <li><a href="../../software/docker/installation.html">Install Docker onto the robot</a></li>
 </ol>
-<p>!!! notebuild.md
-If using a Raspberry Pi for the robot, ensure it has been [properly configured]
-Now, proceed to <a href="./startup.html">startup</a> to build the Docker File and launch the ROS2 framework!</p>
+<p>Now, proceed to <a href="./build.html">build the Docker File.</a></p>
 
 
 

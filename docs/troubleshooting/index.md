@@ -27,6 +27,9 @@ flowchart TD
     ros_comm -->|No| comms_issue[Go to Network Issues]
     ros_comm -->|Yes| ros_launch[Are ROS2 launch files launching?]
 
+    ros_launch --> |Yes| time_issue{Are the ROS nodes rejecting due to time difference?}
+    ros_launch --> |No| check_ros_syntax{Check the error}
+    
     pi_net -->|Yes| pi_time[Is Pi Time correct?]
     pi_net -->|No| connect_pi[Connect to internet and retry]
 ```

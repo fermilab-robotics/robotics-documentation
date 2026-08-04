@@ -16,7 +16,7 @@ Now, source the installed packages so ROS2 knows they exist:
 source install/setup.bash
 ```
 
-Congratulations, you're ready to [launch!](./launch.md)
+Congratulations, you're ready to run your launch files.
 
 
 ## Development Notes

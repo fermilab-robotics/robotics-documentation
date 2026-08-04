@@ -15,6 +15,9 @@ docker compose up <image_name> -d
 # Now, enter the environment and execute commands:
 docker compose exec <image_name> bash
 ```
+
+Replace `<image_name>` with the name of your docker image. (e.g. controller_dev, robot_dev, or laptop_dev)
+
 !!! note
     If you get permission issues, ensure you've added your user to the docker group and given it [necessary permissions](../../software/docker/installation.md#docker-permissions).
 !!! note
@@ -27,3 +30,5 @@ You should now see something like this:
 ```bash
 ros@hermes:~/ws$ 
 ```
+
+Now, you're ready to [startup the ROS framework!](../docker/build.md)

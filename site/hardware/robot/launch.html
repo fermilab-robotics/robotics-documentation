@@ -3103,23 +3103,14 @@
                   
 
 <h1 id="launch">Launch<a class="headerlink" href="#launch" title="Permanent link">&para;</a></h1>
-<p>Launching the Pico Read Software:</p>
+<p>Launching command:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>ros2<span class="w"> </span>launch<span class="w"> </span>hermes_description<span class="w"> </span>hermes.launch.py
 </span></code></pre></div>
-<p>To test that the Pico Driver is receiving commands, plug in the joystick and run in another terminal:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>ros2<span class="w"> </span>launch<span class="w"> </span>my_bringup<span class="w"> </span>joystick.launch.py<span class="w"> </span>
-</span></code></pre></div></p>
-<p>and move around the joystick, observing the LED's / Motor Movement.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Ensure the Pico is <a href="../raspberry_pi_pico/flash.html">flashed</a> and plugged into the Laptop via the micro-USB to USB cable before launching</p>
 </div>
-<p>If you get an Bad File Descriptor error, it is likely a <a href="../../troubleshooting/serial_comms.html">serial communications issue.</a></p>
-<p>Launching the robot as a whole:</p>
-<p>Now run the launch script:
-<code>ros2 launch my_bringup server.launch.py</code></p>
-<p>To launch camera:
-<code>ros2 run realsense2_camera realsense2_camera_node</code></p>
+<p>If you get an Bad File Descriptor error, it is likely a <a href="../../troubleshooting/serial_comms.html">serial communications issue</a> between the Pi and the Pico.</p>
 
 
 

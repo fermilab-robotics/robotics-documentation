@@ -19,5 +19,5 @@ sudo usermod -aG docker $USER
 newgrp docker
 ```
 
-[See more on permissions here.](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
+[See more on permissions from the Docker Docs.](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
 

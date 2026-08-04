@@ -1,5 +1,18 @@
 # Installing Raspberry Pi OS
 
+### Prerequisites
+A laptop with the following programs installed:
+
+- [Raspberry Pi Imager](https://www.raspberrypi.com/software/)
+- Single-board computer: A Raspberry Pi with at least 4GB of RAM (e.g. Pi 4 or Pi 5)
+- MicroSD card (or NVMe drive) with at least 32GB
+- [VSCode](https://code.visualstudio.com/)
+
+!!! note
+
+    In principle, an Nvidia Jetson Nano/Orin could run the robotic framework if the appropriate Docker stage was created; however this has not been tested.
+
+
 !!! note
     Raspberry Pi OS Lite (64-bit) is recommended for performance, though this lacks a desktop environment. 
     For easy debugging, install the full Raspberry Pi OS.
