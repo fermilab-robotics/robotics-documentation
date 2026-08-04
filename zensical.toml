@@ -30,53 +30,75 @@
     "getting-started/index.md",
     "getting-started/prerequisites.md",
     "getting-started/quickstart.md",
-    "getting-started/installation.md"
+    "getting-started/cloning_the_repo.md"
   ]},
-  {"Installation" = [
-    "installation/index.md",
-    "installation/raspberry_pi_os.md",
-    "installation/docker.md",
-    "installation/github.md",
-  ]},
-  {"Hardware" = [
+
+  {"Hardware Components" = [
     "hardware/index.md",
+    {"Laptop" = [
+      "hardware/laptop/index.md",
+      "hardware/laptop/build.md",
+      "hardware/laptop/launch.md",
+    ]},
     {"Robot" = [
       "hardware/robot/index.md",
-      "hardware/robot/startup.md",
-      "hardware/robot/rtc_clock.md"
+      "hardware/robot/build.md",
+      "hardware/robot/launch.md"
       ]},
     {"Controller" = [
-    "controller/index.md",
-    "controller/fix_orientation.md"
+    "hardware/controller/index.md",
+    "hardware/controller/hardware.md",
+    "hardware/controller/fix_orientation.md"
     ]},
+    {"Raspberry Pi" = [
+      "hardware/raspberry_pi/index.md",
+      "hardware/raspberry_pi/raspberry_pi_os.md",
+      "hardware/raspberry_pi/rtc_battery.md",
+    ]},
+    {"Raspberry Pi Pico" = [
+      "hardware/raspberry_pi_pico/index.md",
+      "hardware/raspberry_pi_pico/flash.md",
+      "hardware/raspberry_pi_pico/io.md"
+    ]}
+
   ]},
   {"Software" = [
-  
+    "software/index.md",
     {"Docker" = [
-      "docker/index.md",
-      "docker/stages.md",
-      "docker/docker-compose.md"
+      "software/docker/index.md",
+      "software/docker/installation.md",
+      "software/docker/build.md",
+      "software/docker/stages.md",
+      "software/docker/docker-compose.md"
     ]},
-    {"Robot Operating System" = [
-      "ros/index.md",
-      "ros/launch_files.md",
-      "ros/urdf.md",
-      "ros/gazebo.md"
+    {"ROS 2" = [
+      "software/ros/index.md",
+      "software/ros/build.md",
+      "software/ros/launch_files.md",
+      "software/ros/urdf.md",
+      "software/ros/gazebo.md",
+      "software/ros/package_xml.md",
+      "software/ros/ros2_control.md",
     ]},
   ]},
   {"Networking" = [
     "networking/index.md",
     "networking/access_point.md",
-    "networking/static_ip.md",
     "networking/ssh.md",
     "networking/dds_config.md",
+    "networking/static_ip.md",
   ]},
   {"Troubleshooting" = [
     "troubleshooting/index.md",
+    "troubleshooting/hardware_issues.md",
+    "troubleshooting/ros_node_issue.md",
+    "troubleshooting/ssh_issues.md",
     "troubleshooting/time_issues.md",
     "troubleshooting/gui_issues.md",
-    "troubleshooting/hardware_access_issues.md",
+    "troubleshooting/network_issues.md",
     "troubleshooting/power_issues.md",
+    "troubleshooting/serial_comms.md",
+    "troubleshooting/ros2_missing_packages.md"
   ]},
   {"Development" = [
       "development/index.md",
@@ -84,9 +106,15 @@
   ]},
   {"Documentation" = [
     "documentation/index.md",
+    "documentation/add_new_page.md",
     "documentation/examples.md",
     "documentation/markdown.md",
-    "documentation/add_new_page.md"
+  ]},
+  {"Future Work" = [
+    "future_work/slam.md",
+    "future_work/motor_driver.md",
+    "future_work/robotic_arm.md",
+    "future_work/usb_hub.md"
   ]}
   
 ]

@@ -28,8 +28,15 @@ In development, it's useful to have the [development laptop](../hardware/laptop/
 
 
 ### Creating Wi-Fi Hotspot on Laptop
-Now, configure the [development laptop](../hardware/laptop/index.md) as the hotspot. This is most easily done through the Ubuntu GUI on the ThinkPad. 
-Go to Settings/Wi-Fi/Turn On Wi-Fi Hotspot.. and create a hotspot
+Now, configure the [development laptop](../hardware/laptop/index.md) as the hotspot. This is most easily done through the Ubuntu GUI on the ThinkPad:
+
+1. Open Settings
+2. Click on Wi-Fi in the left sidebar
+3. Click "Turn On Wi-Fi Hotspot..."
+4. Enter the desired Network Name (SSID) and Password
+5. Click "Turn On"
+
+Alternatively, create a Hotspot [through the command line.](https://unix.stackexchange.com/questions/234552/create-wireless-access-point-and-share-internet-connection-with-nmcli)
 
 !!! warning
 
@@ -38,9 +45,12 @@ Go to Settings/Wi-Fi/Turn On Wi-Fi Hotspot.. and create a hotspot
 
 ## Production Setup
 
-In production and deployment, our controller will be the main hotspot, with the laptop connecting to it as needed for visualization.
+In production and deployment, the controller will be the main hotspot, with the laptop connecting to it as required for visualization.
 
 
 ![Production Wireless Interface Network](../images/Wireless_Interface_Map_Prod.svg)
 
 
+!!! note
+
+    If internet connection is required on the robot or controller in production setup, use USB Tethering from a mobile device, ethernet on the Fermilab network (ensure the device is registered on the network BEFORE plugging it in first), or use a network switch. 

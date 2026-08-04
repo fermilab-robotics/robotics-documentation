@@ -1,5 +1,5 @@
 ---
-icon: lucide/vector-square
+icon: lucide/bot
 ---
 
 # The Robot Operating System (ROS)

@@ -15,9 +15,14 @@ A laptop with the following programs installed:
 
 !!! note
 
-    In principle, an Nvidia Jetson Nano/Orin could run the robotic framework if the appropriate Docker stage was [created](./docker/stages#adding-a-new-docker-stage); however this has not been tested.
+    In principle, an Nvidia Jetson Nano/Orin could run the robotic framework if the appropriate Docker stage was [created](./software/docker/stages#adding-a-new-docker-stage); however this has not been tested.
 
+## Setup Steps
 
-1. [Install Raspberry Pi OS on the robot](../../installation/raspberry_pi_os.md)
-2. [Clone the Github repository onto the robot](../../installation/github.md)
-3. [Install Docker onto the robot](../../)
+1. [Install Raspberry Pi OS on the robot](../raspberry_pi/raspberry_pi_os.md)
+2. [Clone the Github repository onto the robot](../../getting-started/cloning_the_repo.md)
+3. [Install Docker onto the robot](../../software/docker/installation.md)
+
+!!! notebuild.md
+If using a Raspberry Pi for the robot, ensure it has been [properly configured]
+Now, proceed to [startup](./startup.md) to build the Docker File and launch the ROS2 framework!

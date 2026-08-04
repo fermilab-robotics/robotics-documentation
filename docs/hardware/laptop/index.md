@@ -21,4 +21,8 @@ The development laptop runs Ubuntu for easy compatibility for ROS2 and Docker.
 ## Installation Steps 
 1. Install Ubuntu, following the [official instructions](https://ubuntu.com/desktop/docs/en/latest/tutorial/install-ubuntu-desktop/)
 
-2. [Install Docker](../../installation/docker.md)
+2. [Install Docker](../../software/docker/installation.md)
+
+3. [Clone the ROS2 Repo](../../getting-started/cloning_the_repo.md#cloning-the-ros2-repository)
+
+4. [Build the package!](./)

@@ -1,3 +1,2 @@
-
-
 # Static IP Addresses
+

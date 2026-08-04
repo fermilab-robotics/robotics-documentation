@@ -1,3 +1,7 @@
+---
+icon: lucide/cog
+---
+
 # Hardware Systems
 
 - [Laptop](./laptop/index.md)
