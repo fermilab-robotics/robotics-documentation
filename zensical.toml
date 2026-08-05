@@ -30,7 +30,8 @@
     "getting-started/index.md",
     "getting-started/prerequisites.md",
     "getting-started/quickstart.md",
-    "getting-started/cloning_the_repo.md"
+    "getting-started/cloning_the_repo.md",
+    "getting-started/setting-up-RVR.md"
   ]},
 
   {"Hardware Components" = [
