@@ -51,6 +51,13 @@ In production and deployment, the controller will be the main hotspot, with the 
 ![Production Wireless Interface Network](../images/Wireless_Interface_Map_Prod.svg)
 
 
+To setup production layout, run these commands on the controller:
+```bash
+sudo nmcli device wifi hotspot ssid "fermi-robotics" password "coolrobots" ifname wlan0
+```
+
+Now run `hostname -i` on the robot to find it's IP (by connecting it to a monitor)
+
 !!! note
 
     If internet connection is required on the robot or controller in production setup, use USB Tethering from a mobile device, ethernet on the Fermilab network (ensure the device is registered on the network BEFORE plugging it in first), or use a network switch. 

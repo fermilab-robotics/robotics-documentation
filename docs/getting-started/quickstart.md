@@ -1,6 +1,6 @@
-# Quickstart
+# Quickstart (Production)
 
-If the Controller And Robot already have the software on them, it's easy to launch!
+Build the production Docker Images to ensure
 
 - [Launch the robot](../hardware/robot/launch.md)
 - [Launch the controller](../hardware/controller/launch.md)

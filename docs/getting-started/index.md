@@ -6,7 +6,6 @@ icon: lucide/rocket
 
 ## Installation Instructions
 
-
 ### Laptop
 - [Setup the development laptop](../hardware/laptop/index.md)
 
@@ -18,3 +17,8 @@ icon: lucide/rocket
 ### Controller
 - [Setup the Controller Device](../hardware/controller/index.md)
 
+
+
+### Boot on Start
+
+- [To setup the robots to boot on start](./boot_on_start.md)

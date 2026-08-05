@@ -111,6 +111,7 @@
     "documentation/markdown.md",
   ]},
   {"Future Work" = [
+    "future_work/index.md",
     "future_work/slam.md",
     "future_work/motor_driver.md",
     "future_work/robotic_arm.md",

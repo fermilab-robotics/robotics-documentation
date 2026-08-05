@@ -34,6 +34,12 @@ and replace pool line with:
 server 10.42.0.1  iburst
 ```
 
+Apply the new settings:
+```bash
+sudo systemctl restart chrony
+sudo systemctl enable chrony
+```
+
 ## Adding an RTC clock
 
 Check the [RTC battery charging.](../hardware/raspberry_pi/rtc_battery.md)
